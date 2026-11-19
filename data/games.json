@@ -7,8 +7,8 @@
     "homePicks": [
       "blaze-doom",
       "cascadefx",
-      "evilaus",
-      "shattered-decks"
+      "shattered-decks",
+      "z-fighter"
     ],
     "homePicksLabel": "Gameblabla's picks"
   },
@@ -1777,6 +1777,102 @@
           "url": "https://youtu.be/5bpRwT5rJX0"
         }
       ]
+    },
+    {
+      "id": "z-fighter",
+      "slug": "z-fighter",
+      "title": "Z-Fighter",
+      "originalTitle": "",
+      "collection": "retro",
+      "category": "Original",
+      "genre": "Shmup",
+      "language": "English",
+      "languages": [
+        "English"
+      ],
+      "platforms": [
+        "NEC PC-FX"
+      ],
+      "summary": "Z-Fighter is a 3D shmup Homebrew Game for the NEC PC-F",
+      "icon": "",
+      "hero": "img/zfight_gamer_shot_1914.png",
+      "screenshots": [
+        "img/zfight_gamer_shot_1914.png",
+        "img/zfight_gamer_shot_3521.png",
+        "img/zfight_gamer_shot_4205.png"
+      ],
+      "videos": [
+        {
+          "title": "Gameplay",
+          "url": "https://www.youtube.com/watch?v=NdpKHW8hmLo"
+        }
+      ],
+      "links": [
+        {
+          "label": "NEC PC-FX",
+          "url": "https://github.com/gameblabla/zfighter-pcfx/releases/download/1.0/ZFighter3D_pcfx.7z",
+          "type": "download",
+          "platform": "NEC PC-FX",
+          "format": "7Z"
+        }
+      ],
+      "kind": "original",
+      "kindLabel": "Original game",
+      "collectionLabel": "Games",
+      "section": "Original games",
+      "portType": "",
+      "releaseDate": "2026-11-19"
+    },
+    {
+      "id": "wolfenstein-3-d",
+      "slug": "wolfenstein-3-d",
+      "title": "Wolfenstein 3-D",
+      "originalTitle": "",
+      "collection": "retro",
+      "category": "Port",
+      "genre": "FPS",
+      "language": "English",
+      "languages": [
+        "English"
+      ],
+      "platforms": [
+        "NEC PC-FX"
+      ],
+      "summary": "Port of Wolfenstein 3-D for the NEC PC-FX",
+      "icon": "",
+      "hero": "img/wolf3dfx_title.png",
+      "screenshots": [
+        "img/wolf3dfx_title.png",
+        "img/wolf_pcfx_shot_4856.png"
+      ],
+      "videos": [
+        {
+          "title": "Gameplay",
+          "url": "https://www.youtube.com/watch?v=3Ic-SffOAb0"
+        }
+      ],
+      "links": [
+        {
+          "label": "NEC PC-FX",
+          "url": "https://gameblabla.github.io/wolf3d-pcfx_webcreator/",
+          "type": "download",
+          "platform": "NEC PC-FX",
+          "format": ""
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/gameblabla/wolf3d-pcfx",
+          "type": "source",
+          "platform": "",
+          "format": ""
+        }
+      ],
+      "kind": "port",
+      "kindLabel": "Port",
+      "collectionLabel": "Games",
+      "section": "Homebrew ports",
+      "portType": "homebrew",
+      "releaseDate": "2026-10-28"
     }
   ]
 }
