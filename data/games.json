@@ -5,10 +5,10 @@
     "total": 27,
     "updatedFor": "unified games tab, checkbox original/port filters, language flags, platform icons, non-cropped screenshots",
     "homePicks": [
-      "blaze-doom",
       "cascadefx",
       "shattered-decks",
-      "z-fighter"
+      "z-fighter",
+      "before-the-dawn"
     ],
     "homePicksLabel": "Gameblabla's picks"
   },
@@ -1873,6 +1873,51 @@
       "section": "Homebrew ports",
       "portType": "homebrew",
       "releaseDate": "2026-10-28"
+    },
+    {
+      "id": "before-the-dawn",
+      "slug": "before-the-dawn",
+      "title": "Before the Dawn",
+      "originalTitle": "",
+      "collection": "retro",
+      "category": "Original",
+      "genre": "RPG",
+      "language": "English",
+      "languages": [
+        "English"
+      ],
+      "platforms": [
+        "NEC PC-FX"
+      ],
+      "summary": "An ambitious fire emblem fan game with 3D graphics for the PC-FX",
+      "icon": "",
+      "hero": "img/f_cast_close.png",
+      "screenshots": [
+        "img/f_cast_close.png",
+        "img/fe_shot_15862.png",
+        "img/fe_shot_4237.png"
+      ],
+      "videos": [
+        {
+          "title": "Gameplay",
+          "url": "https://youtube.com/watch?v=3A1X6yCuIPQ"
+        }
+      ],
+      "links": [
+        {
+          "label": "NEC PC-FX",
+          "url": "https://gameblabla.itch.io/before-the-dawn",
+          "type": "download",
+          "platform": "NEC PC-FX",
+          "format": ""
+        }
+      ],
+      "kind": "original",
+      "kindLabel": "Original game",
+      "collectionLabel": "Games",
+      "section": "Original games",
+      "portType": "",
+      "releaseDate": "2026-12-10"
     }
   ]
 }
